@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "pickupcontrol",
+    "name": "Pickup Control",
+    "description": "Items are picked up only while sneaking or by right-clicking them.",
+    "version": "${version}",
+    "mcversion": "1.12.2",
+    "authorList": ["Tm094606"]
+  }
+]
